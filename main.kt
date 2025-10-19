@@ -4,6 +4,7 @@ fun main(){
     for (i in 1..12){
         for (j in 1..12){
             print("${i*j}\t")
+            print("thank you!")
         }
         println()
     }
