@@ -5,6 +5,7 @@ fun main(){
         for (j in 1..12){
             print("${i*j}\t")
             print("thank you!")
+            print("this is my contact surafeltesfaw89@gmail.com")
         }
         println()
     }
